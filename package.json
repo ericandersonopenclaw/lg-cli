@@ -1,0 +1,1 @@
+{"name": "lg-cli", "version": "0.1.0", "description": "CLI for company logos", "bin": {"lg": "./lg.js"}, "main": "lg.js", "scripts": {"start": "node lg.js"}, "keywords": ["logo", "company", "cli"], "author": "OpenClaw 🦞", "license": "MIT"}
